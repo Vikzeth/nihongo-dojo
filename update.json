@@ -1,10 +1,10 @@
 {
- "version": "3.6",
- "code": 26,
- "apk": "https://raw.githubusercontent.com/Vikzeth/nihongo-dojo/main/NihongoDojo-3.6.apk",
+ "version": "3.7",
+ "code": 27,
+ "apk": "https://raw.githubusercontent.com/Vikzeth/nihongo-dojo/main/NihongoDojo-3.7.apk",
  "notes": [
-  "Escritura: botón «No lo sé» (te enseña cómo se escribe) y «Repetir ahora»",
-  "Lo que escribes con fallos vuelve a salir más tarde en la sesión, primero calcándolo, como en Kanji Dojo"
+  "Nueva ruta 📻 Con Anna (NHK): 48 lecciones con su práctica, y onomatopeyas.",
+  "Nueva ruta 📻 Con Anna (NHK): 48 lecciones con su práctica, y onomatopeyas."
  ],
- "size": 392960
+ "size": 413585
 }
