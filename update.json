@@ -1,10 +1,10 @@
 {
- "version": "3.7",
- "code": 27,
- "apk": "https://raw.githubusercontent.com/Vikzeth/nihongo-dojo/main/NihongoDojo-3.7.apk",
+ "version": "3.8",
+ "code": 28,
+ "apk": "https://raw.githubusercontent.com/Vikzeth/nihongo-dojo/main/NihongoDojo-3.8.apk",
  "notes": [
-  "📻 Nueva ruta «Con Anna» (NHK): 48 lecciones con enlace a NHK y práctica de su frase clave y gramática.",
-  "🔊 Onomatopeyas: 32 palabras con ejemplo para aprender y repasar."
+  "🎨 Nuevo diseño: portada ilustrada e Inicio por bloques (tu camino, tu constancia con tu semana, desafíos).",
+  "📱 Barra de pestañas abajo: Inicio, Camino, Practicar, Progreso y Más."
  ],
- "size": 413585
+ "size": 417681
 }
