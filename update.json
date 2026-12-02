@@ -1,10 +1,10 @@
 {
- "version": "3.8",
- "code": 28,
- "apk": "https://raw.githubusercontent.com/Vikzeth/nihongo-dojo/main/NihongoDojo-3.8.apk",
+ "version": "3.9",
+ "code": 29,
+ "apk": "https://raw.githubusercontent.com/Vikzeth/nihongo-dojo/main/NihongoDojo-3.9.apk",
  "notes": [
-  "🎨 Nuevo diseño: portada ilustrada e Inicio por bloques (tu camino, tu constancia con tu semana, desafíos).",
-  "📱 Barra de pestañas abajo: Inicio, Camino, Practicar, Progreso y Más."
+  "💬 Nuevo (experimental): conversa en inglés con Claude, escribiendo o hablando. Se activa en Ajustes con tu clave de la API de Anthropic.",
+  "Corrige tus frases, traduce y lee las respuestas en voz alta; modo manos libres."
  ],
- "size": 417681
+ "size": 524433
 }
